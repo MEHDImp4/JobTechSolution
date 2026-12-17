@@ -1,6 +1,17 @@
 # JobTech
 
+[![CI workflow](https://github.com/MEHDImp4/JobTechSolution/actions/workflows/ci.yml/badge.svg)](https://github.com/MEHDImp4/JobTechSolution/actions/workflows/ci.yml)
+
 JobTech is a recruitment management application developed as a capstone project. It supports the hiring workflow from publishing job offers to reviewing applications, planning interviews, and evaluating candidates.
+
+## Workflow overview
+
+| Stage | Application capability |
+| --- | --- |
+| Publish | Manage job offers |
+| Apply | Collect and review candidate applications |
+| Interview | Plan interviews and evaluate candidates |
+| Assist | Optional NVIDIA NIM CV summaries, with a local fallback |
 
 ## Features
 
@@ -45,3 +56,7 @@ To enable the optional NVIDIA-powered CV summary integration, configure `NVIDIA_
 - `app/frontend/` — React and TypeScript client
 - `docker-compose.yml` — local backend, frontend, MySQL, and Redis services
 - `EXPLICATION_CODEBASE_DEBUTANT.md` — French-language codebase guide
+
+---
+
+[Developer portfolio](https://github.com/MEHDImp4) · [Issues](https://github.com/MEHDImp4/JobTechSolution/issues) · [Actions](https://github.com/MEHDImp4/JobTechSolution/actions)
